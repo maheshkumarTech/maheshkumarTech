@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mahesh Kumar 👋
 
-<!--
-**maheshkumarTech/maheshkumarTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Engineer with 6+ years of experience building web applications, business solutions, and automation systems.
 
-Here are some ideas to get you started:
+## What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Build full-stack web applications
+* Design and develop backend APIs
+* Create business management solutions
+* Automate workflows and processes
+* Deploy and maintain scalable applications
+
+## Current Focus
+
+* Building portfolio projects
+* Exploring freelancing opportunities
+* Creating software solutions for real-world problems
+
+## Let's Connect
+
+📧 Email: [maheshkumar.s.tech@gmail.com](mailto:maheshkumar.s.tech@gmail.com)
+
+---
+
+Always learning. Always building.
